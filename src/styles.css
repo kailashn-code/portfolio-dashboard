@@ -92,3 +92,5 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--focus);outline-offs
 .skip:focus{top:12px;transform:none}
 .skip:focus-visible{outline-offset:-2px}
 @media(forced-colors:active){a:focus-visible,button:focus-visible,.theme-option:has(input:focus-visible){outline-color:Highlight}}
+
+.theme-option-label{display:inline-flex;align-items:center;gap:11px;min-width:0}.theme-option .theme-option-label svg{flex:none;color:var(--icon);stroke-width:1.8}
