@@ -4,7 +4,7 @@ A dashboard-style portfolio showcasing my frontend experience, projects, and ski
 
 ![Animated preview of the portfolio dashboard](docs/portfolio-preview.gif)
 
-[View the live portfolio](https://devkailash.github.io/portfolio-dashboard/)
+[View the live portfolio](https://kailashn-code.github.io/portfolio-dashboard/)
 
 Built with React, TypeScript, Vite, and CSS. The interface supports responsive layouts, light and dark themes, and reduced motion.
 
