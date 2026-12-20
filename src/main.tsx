@@ -342,7 +342,7 @@ function App(){
       <div className="brand">
         <Link to="/" className="brand-link" aria-label="Kailash N, Frontend Engineer, Overview" data-tooltip="Kailash N" data-compact-only=""
           onClick={() => { if (open && location.pathname === '/') closeNavigation() }}>
-          <span className="avatar brand-monogram" aria-hidden="true"><span className="brand-brace">{'{'}</span>K<span className="brand-brace">{'}'}</span></span>
+          <span className="avatar brand-monogram" aria-hidden="true">K</span>
           <span className="brand-copy">
             <strong>Kailash N</strong>
             <small className="role-subtitle">
