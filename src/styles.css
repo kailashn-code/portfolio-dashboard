@@ -238,10 +238,10 @@ body{background:var(--canvas);color:var(--ink);font-size:16px}
   font-size: clamp(26px, 4cqi, 34px);
   line-height: 1.15;
   letter-spacing: -.035em;
-  font-weight: 550;
+  font-weight: 400;
   font-variant-numeric: tabular-nums;
 }
-.impact-unit { font-size: .64em; letter-spacing: -.015em; font-weight: 500; }
+.impact-unit { font-size: .64em; letter-spacing: -.015em; font-weight: inherit; }
 .impact-focus {
   margin-top: 20px;
   padding-top: 16px;
