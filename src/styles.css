@@ -159,6 +159,23 @@ body{background:var(--canvas);color:var(--ink);font-size:16px}
   .theme-option:has(input:checked), .nav-item.active { border: 2px solid Highlight; }
 }
 .brand-copy strong{font-size:16px;font-weight:600}.brand-copy small{font-size:12px;color:var(--muted)}
+.role-subtitle { display: block; min-width: 0; }
+.role-animation { display: grid; min-height: 1.3em; }
+.role-animation > span { grid-area: 1 / 1; opacity: 0; animation: role-cycle 15s infinite; }
+.role-animation > span:nth-child(2) { animation-delay: 5s; }
+.role-animation > span:nth-child(3) { animation-delay: 10s; }
+.brand-link:is(:hover, :focus-visible) .role-animation > span { animation-play-state: paused; }
+@keyframes role-cycle {
+  0%, 29% { opacity: 1; transform: translateY(0); }
+  33% { opacity: 0; transform: translateY(-4px); }
+  96% { opacity: 0; transform: translateY(4px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .role-animation > span { animation: none; }
+  .role-animation > span:first-child { opacity: 1; }
+  .role-animation > span:not(:first-child) { display: none; }
+}
 .avatar{background:#d8d1ed;color:#302842}
 
 .icon-button{color:var(--muted);border-radius:50%;width:38px;height:38px}.icon-button:hover{background:var(--hover);color:var(--ink)}
@@ -206,6 +223,17 @@ body{background:var(--canvas);color:var(--ink);font-size:16px}
 
 /* Neutral accents keep visual hierarchy in type, spacing and surface tones. */
 .avatar,.avatar.large{background:var(--surface-raised);color:var(--ink)}.text-link{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}.nav-item,.sidebar-links a,.theme-option,.project-row,.icon-button,.top-resume,.subtle-button,.copy-email{transition:background-color .16s ease,color .16s ease}
+.brand-monogram {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 650;
+  letter-spacing: -.04em;
+  background: var(--surface-raised);
+}
+.brand-brace { color: var(--muted); font-weight: 500; }
 
 /* A brief illustrative search entrance; the case study remains in the document. */
 .search-illustration-query{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.search-query-text{display:inline-block;max-width:100%;overflow:hidden;vertical-align:bottom;text-overflow:ellipsis}.ai-search-entrance .search-query-text{animation:search-query-reveal .65s steps(28,end) both}.ai-search-entrance .search-illustration{animation:search-bar-settle .42s ease-out .58s both}.ai-search-entrance .feature-overview,.ai-search-entrance .detail-layout{animation:search-content-reveal .35s ease-out .85s both}.ai-search-entrance .detail-layout:focus-within{animation:none;opacity:1;transform:none}@keyframes search-query-reveal{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}@keyframes search-bar-settle{from{transform:translateY(18px)}to{transform:translateY(0)}}@keyframes search-content-reveal{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}@media(prefers-reduced-motion:reduce){.ai-search-entrance .search-query-text,.ai-search-entrance .search-illustration,.ai-search-entrance .feature-overview,.ai-search-entrance .detail-layout{animation:none}}
