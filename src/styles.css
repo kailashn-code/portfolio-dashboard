@@ -211,6 +211,7 @@ body{background:var(--canvas);color:var(--ink);font-size:16px}
 .search-illustration-query{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.search-query-text{display:inline-block;max-width:100%;overflow:hidden;vertical-align:bottom;text-overflow:ellipsis}.ai-search-entrance .search-query-text{animation:search-query-reveal .65s steps(28,end) both}.ai-search-entrance .search-illustration{animation:search-bar-settle .42s ease-out .58s both}.ai-search-entrance .feature-overview,.ai-search-entrance .detail-layout{animation:search-content-reveal .35s ease-out .85s both}.ai-search-entrance .detail-layout:focus-within{animation:none;opacity:1;transform:none}@keyframes search-query-reveal{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}@keyframes search-bar-settle{from{transform:translateY(18px)}to{transform:translateY(0)}}@keyframes search-content-reveal{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}@media(prefers-reduced-motion:reduce){.ai-search-entrance .search-query-text,.ai-search-entrance .search-illustration,.ai-search-entrance .feature-overview,.ai-search-entrance .detail-layout{animation:none}}
 
 .welcome .welcome-role{margin-top:8px;color:var(--ink);font-weight:500;line-height:1.45}
+.welcome .overview-avatar { object-fit: cover; }
 .welcome .welcome-role + p { margin-top: 5px; max-width: 68ch; text-wrap: balance; }
 
 /* Overview metrics share one surface and use the dashboard's neutral palette. */

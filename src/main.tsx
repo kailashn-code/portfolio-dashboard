@@ -128,7 +128,7 @@ function Overview() {
   return (
     <div className="page overview">
       <div className="welcome">
-        <div className="avatar large" aria-hidden="true">KN</div>
+        <img className="avatar large overview-avatar" src={import.meta.env.BASE_URL + 'overview-avatar.png'} alt="" width="58" height="58"/>
         <div>
           <h1 tabIndex={-1}>Hi, I’m Kailash.</h1>
           <p className="welcome-role">Frontend Engineer · Specialization Lead</p>
